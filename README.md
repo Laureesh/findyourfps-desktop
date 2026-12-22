@@ -78,6 +78,8 @@ The app downloads new versions by itself and installs them when you restart it. 
 
 **You need:** Windows 10 or 11, 64-bit.
 
+**Languages:** English, Español, Português (Brasil) and Deutsch. Change it in **Settings > Appearance > Language**.
+
 ## Games it can record
 
 Apex Legends · Call of Duty: Warzone · Counter-Strike 2 · Cyberpunk 2077 · Elden Ring · Fortnite · GTA V · League of Legends · Marvel Rivals · Minecraft (Java) · Overwatch 2 · Rainbow Six Siege · Rocket League · Valorant
